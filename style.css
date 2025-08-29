@@ -1,0 +1,428 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Raleway", sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+header {
+    border-bottom: 1px solid #aaaaaa3c;
+    height: 80px;
+    width: 100vw;
+    padding: 0 4rem;
+}
+
+.container {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+    margin: auto 0;
+    display: flex;
+    gap: 1rem;
+}
+
+.logo-img {
+    width: 100%;
+}
+
+.logo-text {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.navbar {
+    display: flex;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-left: 6rem;
+}
+
+.nav-item-list a {
+    color: #000;
+}
+
+.nav-item-list a:hover {
+    color: #FFAF3D;
+}
+
+.login-session {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.login-btn:hover {
+    color: #FFAF3D;
+}
+
+.login-item {
+    color: #aaaaaab7;
+    position: relative;
+    margin: 0 0.5rem;
+}
+
+.login-item i {
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.login-item :hover {
+    color: #FFAF3D;
+}
+
+
+.badge {
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border-radius: 100%;
+    position: absolute;
+    top: -10px;
+    right: -6px;
+}
+
+.badge-num {
+    color: #fff;
+    font-size: 1rem;
+    inset: 1px;
+    position: absolute;
+    font-weight: 500;
+}
+
+.nav-login {
+    display: flex;
+    gap: 1rem;
+}
+
+.login-btn {
+    font-weight: 600;
+    cursor: pointer;
+}
+
+ul>div.login-btn {
+    color: #aaaaaab7;
+}
+
+/* hero content */
+.sec-container {
+    width: 95vw;
+    min-height: 100vh;
+    margin: auto;
+}
+
+.sec-container h1 {
+    margin-top: 4rem;
+    font-size: 2rem;
+    font-weight: 400;
+    padding: 0 1.8rem;
+}
+
+.item-box {
+    margin-top: 1.5rem;
+    height: 500px;
+    padding: 1.2rem;
+    display: flex;
+}
+
+/* left box */
+
+.left-box {
+    width: 650px;
+    height: 80%;
+    /* border: 1px solid rebeccapurple; */
+    padding: 0.5rem;
+}
+
+.box1 {
+    width: 100%;
+    height: 60%;
+    border: 1px solid #F6F6F6;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    gap: 2rem;
+}
+
+.box2 {
+    width: 100%;
+    height: 60%;
+    border-radius: 8px;
+    border: 1px solid #F6F6F6;
+}
+
+
+
+.box-icon {
+    border: 2px solid #FFAF3D;
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    margin-left: 2rem;
+    position: relative;
+    cursor: pointer;
+}
+
+.box-icon:hover {
+    border-color: #f99100;
+}
+
+.box-icon i {
+    font-size: 1.5rem;
+    position: absolute;
+    top: 10px;
+    left: 8px;
+    color: #FFAF3D;
+}
+
+.box-icon i:hover {
+    color: #f99100;
+}
+
+.box1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.box2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.box-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 8px;
+    background-image: url(https://cdn.pixabay.com/photo/2017/09/06/11/41/clean-2721104_960_720.jpg);
+    padding: 1rem;
+}
+
+.box-img:hover {
+    border: 5px solid #FFAF3D;
+}
+
+.card {
+    width: 50px;
+    height: 50px;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+.card img {
+    width: 100%;
+}
+
+h4,
+p {
+    color: #fff;
+    margin: .5rem 0;
+    font-size: 12px;
+}
+
+.box-info {
+    width: 180px;
+    height: 180px;
+    /* margin-right: 8rem; */
+    padding: 1rem 0;
+}
+
+.dot {
+    display: flex;
+    gap: 5px;
+}
+
+
+.tripple-dot-1 {
+    margin-top: 12px;
+    width: 15px;
+    height: 15px;
+    background-color: #FFAF3D;
+    border-radius: 100%;
+}
+
+.tripple-dot-2 {
+    margin-top: 12px;
+    width: 15px;
+    height: 15px;
+    background-color: #aaaaaa3c;
+    border-radius: 100%;
+}
+
+.tripple-dot-3 {
+    margin-top: 12px;
+    width: 15px;
+    height: 15px;
+    background-color: #aaaaaa3c;
+    border-radius: 100%;
+}
+
+.selector-con {
+    display: flex;
+    justify-content: start;
+    margin-top: 0.7rem;
+}
+
+.selector-box {
+    padding: 4px 10px;
+}
+
+.selector-box:focus {
+    border: 2px solid #FFAF3D;
+}
+
+.selector-box:visited {
+    border: 2px solid #FFAF3D;
+}
+
+/* right box */
+
+.right-box {
+    margin-top: 0.5rem;
+    margin-inline: auto;
+    width: 650px;
+    height: 80%;
+    padding: 0.5rem;
+    border: 1px solid #F6F6F6;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.rb-title {
+    width: 100%;
+    height: 25%;
+}
+
+.rb-title h1 {
+    padding: 0;
+    margin: 1.3rem 0;
+    font-weight: 600;
+    font-size: 1.7rem;
+}
+
+.rb-sub-title {
+    display: flex;
+    justify-content: space-between;
+}
+
+.sub-title {
+    display: flex;
+    color: #aaaaaab7;
+}
+
+.sub-total,
+.total-price {
+    color: #aaaaaa;
+    font-size: 1.1rem;
+}
+
+.total-price {
+    margin-right: 1rem;
+    color: #000;
+}
+
+.total-price-item2 {
+    margin-right: 1rem;
+}
+
+/* promotion-section */
+
+.promotion-section {
+    display: flex;
+    justify-content: space-between;
+}
+
+.promotion-icon {
+    font-size: 1.4rem;
+    color: #FFAF3D;
+    align-items: center;
+    display: flex;
+
+}
+
+.promotion-input {
+    width: 300px;
+    height: 30px;
+    flex: 2;
+    margin: 1rem 1rem;
+}
+
+.promotion-input input {
+    width: 100%;
+    height: 100%;
+    border-color: #aaaaaa3c;
+    border-radius: 5px;
+}
+
+.promotion-submit {
+    margin: .5rem 0;
+    margin-right: 2rem;
+}
+
+.promotion-submit button {
+    width: 100%;
+    padding: 10px 24px;
+    border-radius: 8px;
+    background-color: #fff;
+    border: 2px solid #FFAF3D;
+    cursor: pointer;
+}
+
+.promotion-submit button:hover {
+    background-color: #FFAF3D;
+}
+
+.payment-sum {
+    display: flex;
+    justify-content: space-between;
+}
+
+.total-payment {
+    margin-top: .6rem;
+}
+
+.total-payment-num {
+    font-size: 2rem;
+    color: #FFAF3D;
+    font-weight: 600;
+    margin-right: 2rem;
+}
+
+.pay-btn {
+    width: 400px;
+    height: 50px;
+    margin: auto;
+}
+
+.pay-btn button {
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    background-color: #FFAF3D;
+    border: none;
+    font-weight: 800;
+    cursor: pointer;
+
+}
+
+.pay-btn button:hover {
+    background-color: #ffc573;
+}
